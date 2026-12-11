@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AccuView TV — A Simple TV Option for People Moving In</title>
+<meta name="description" content="Apartment teams and moving businesses: share AccuView TV with new residents and customers. Live TV, live sports, movies and shows for $39.95/month.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1a33; --navy2:#122647; --blue:#1d6fe8; --blue2:#3d8bff;
+  --gold:#ffc72c; --gold2:#ffb300; --ink:#0f172a; --muted:#5b6476;
+  --line:#e3e8f0; --bg:#f6f8fc; --white:#fff; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1.2 inherit;font-family:inherit;padding:15px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;min-height:52px;text-align:center}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 8px 22px rgba(255,199,44,.35)}
+.btn-gold:hover{background:var(--gold2)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(29,111,232,.3)}
+.btn-blue:hover{background:var(--blue2)}
+
+/* header */
+header{background:var(--navy);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header img{height:40px;width:auto}
+header a.call{color:#fff;font-weight:600;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:6px;white-space:nowrap}
+header a.call span{color:var(--gold)}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(29,111,232,.45),transparent 60%),linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:44px 0 56px;overflow:hidden}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:rgba(255,199,44,.12);border:1px solid rgba(255,199,44,.35);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(32px,8vw,56px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.sub{font-size:clamp(17px,4.4vw,20px);color:#cfdaf0;max-width:620px;margin-bottom:26px}
+.hero p.sub b{color:#fff}
+.picker-label{font-size:14px;font-weight:600;color:#9fb2d6;margin-bottom:10px}
+.picker{display:grid;grid-template-columns:1fr;gap:12px;max-width:640px;margin-bottom:22px}
+.pick{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;text-decoration:none;color:#fff;transition:border-color .15s,background .15s}
+.pick:hover{border-color:var(--gold);background:rgba(255,199,44,.08)}
+.pick .ic{flex:0 0 46px;height:46px;border-radius:12px;background:var(--gold);display:grid;place-items:center}
+.pick .ic svg{width:26px;height:26px}
+.pick b{display:block;font-size:17px}
+.pick small{display:block;color:#a9b8d4;font-size:14px}
+.pick .arr{margin-left:auto;color:var(--gold);font-size:22px}
+.hero .see{display:block;color:#fff;font-weight:600;font-size:15px}
+.hero .see a{color:var(--gold);text-underline-offset:3px}
+@media(min-width:720px){.picker{grid-template-columns:1fr 1fr}.hero{padding:70px 0 80px}}
+
+/* sections */
+section{padding:56px 0}
+.alt{background:var(--bg)}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+h2{font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:800;letter-spacing:-.015em;margin-bottom:12px}
+.lead{color:var(--muted);font-size:17px;max-width:640px;margin-bottom:26px}
+.cards{display:grid;gap:14px}
+@media(min-width:720px){.cards.three{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+.card .num{width:34px;height:34px;border-radius:10px;background:#e8f0fe;color:var(--blue);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+.cta-row{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:16px;font-size:15px;color:var(--muted);background:#fff8e1;border:1px solid #ffe7a3;border-radius:12px;padding:12px 14px}
+.note b{color:var(--ink)}
+
+/* product */
+.product{background:var(--navy);color:#fff}
+.product .kicker{color:var(--gold)}
+.product .lead{color:#c3cfe6}
+.price{display:flex;align-items:baseline;gap:6px;margin:4px 0 22px}
+.price b{font-size:54px;font-weight:800;color:var(--gold);line-height:1}
+.price span{color:#c3cfe6;font-size:18px}
+.feats{display:grid;gap:10px}
+@media(min-width:720px){.feats{grid-template-columns:1fr 1fr}}
+.feat{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px 16px}
+.feat svg{flex:0 0 22px;width:22px;height:22px;margin-top:2px}
+.feat b{display:block}
+.feat small{color:#b6c3dc;font-size:14px}
+.slogan{margin-top:22px;font-weight:700;color:var(--gold);font-size:18px}
+
+/* form */
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(15,23,42,.06);max-width:720px}
+.row{display:grid;gap:14px;margin-bottom:14px}
+@media(min-width:640px){.row.two{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+label .opt{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:#fbfcfe;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;outline:none;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(29,111,232,.12);background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;margin-top:6px}
+.fine{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.ok{display:none;text-align:center;padding:30px 10px}
+.ok .check{width:64px;height:64px;border-radius:50%;background:#e7f8ee;display:grid;place-items:center;margin:0 auto 14px}
+.ok h3{font-size:24px;margin-bottom:6px}
+.ok p{color:var(--muted)}
+.err{display:none;margin-top:12px;color:#b42318;font-size:14px;text-align:center}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:16.5px;padding:17px 28px 17px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;color:var(--blue);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 17px;font-size:15.5px}
+
+footer{background:var(--navy);color:#9fb2d6;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+footer img{height:36px;width:auto}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+@media(min-width:720px){footer .wrap{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
+    <a class="call" href="tel:+12095873117">Rodney <span>209-587-3117</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">For apartment teams &amp; moving businesses</div>
+    <h1>New home. New TV.<br><em>One simple option to share.</em></h1>
+    <p class="sub">People who just moved still need TV at their new place. <b>AccuView TV</b> is live TV, live sports, movies, and shows for <b>$39.95/month</b> — and you can point them to it in seconds.</p>
+
+    <div class="picker-label">Which best describes you?</div>
+    <div class="picker">
+      <a class="pick" href="#apartments">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M15 9h3a1 1 0 0 1 1 1v11"/><path d="M8 8h1M11 8h1M8 12h1M11 12h1M8 16h1M11 16h1"/></svg></span>
+        <span><b>I manage apartments</b><small>Leasing teams &amp; property managers</small></span>
+        <span class="arr">→</span>
+      </a>
+      <a class="pick" href="#movers">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></span>
+        <span><b>I help people move</b><small>Truck-rental dealers &amp; movers</small></span>
+        <span class="arr">→</span>
+      </a>
+    </div>
+    <div class="see">See what residents and customers would see: <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a></div>
+  </div>
+</section>
+
+<section id="apartments">
+  <div class="wrap">
+    <div class="kicker">For apartment &amp; property-management teams</div>
+    <h2>Add AccuView to your move-in packet</h2>
+    <p class="lead">Your new residents are choosing TV service right after they get their keys. Give them one simple option in the materials you already send.</p>
+    <div class="cards three">
+      <div class="card"><div class="num">1</div><h3>Welcome email or packet</h3><p>Add one line and a link to the welcome email or move-in packet your team already sends.</p></div>
+      <div class="card"><div class="num">2</div><h3>Start with one community</h3><p>Try it at a single property first. Roll it out to more communities only if it helps your residents.</p></div>
+      <div class="card"><div class="num">3</div><h3>No change to your workflow</h3><p>No setup, no selling, no extra steps for your leasing team. Residents review and sign up on their own.</p></div>
+    </div>
+    <div class="note"><b>Not the right person?</b> Just let us know who handles move-in materials or local partnerships, and Rodney will reach out to them.</div>
+    <div class="cta-row"><a class="btn btn-blue" href="#contact" data-type="Apartment / property management">Add AccuView to your move-in packet</a></div>
+  </div>
+</section>
+
+<section id="movers" class="alt">
+  <div class="wrap">
+    <div class="kicker">For truck-rental dealers, rental businesses &amp; movers</div>
+    <h2>Share it with customers at pickup</h2>
+    <p class="lead">Your customers are heading to a new home and will be choosing TV when they get there. A quick mention at pickup or in your follow-up is all it takes.</p>
+    <div class="cards three">
+      <div class="card"><div class="num">1</div><h3>At pickup or after the move</h3><p>Share it at the counter when they grab the keys, or include it in your post-move follow-up.</p></div>
+      <div class="card"><div class="num">2</div><h3>Right moment, useful tip</h3><p>Customers are already setting up a new home. A simple TV option is genuinely helpful.</p></div>
+      <div class="card"><div class="num">3</div><h3>One link or one card</h3><p>Keep it simple: a single link or a small QR card on the counter. Nothing to explain or sell.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn btn-blue" href="#contact" data-type="Truck rental / moving business">Share it with customers at pickup</a></div>
+  </div>
+</section>
+
+<section class="product">
+  <div class="wrap">
+    <div class="kicker">What AccuView TV is</div>
+    <h2>Live TV, live sports, movies, and shows</h2>
+    <div class="price"><b>$39.95</b><span>/month</span></div>
+    <div class="feats">
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>15,000+ live channels</b><small>Local stations, sports, news, and premium channels</small></span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>7-day money-back guarantee</b><small>Try it for a week, risk-free</small></span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>No contract</b><small>Month to month</small></span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>No credit check</b><small>Nothing to qualify for</small></span></div>
+    </div>
+    <div class="slogan">Live TV Your Way.</div>
+    <div class="cta-row"><a class="btn btn-gold" href="http://buyaccuviewtv.com" target="_blank" rel="noopener">See it at buyaccuviewtv.com</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">How it works for partners</div>
+    <h2>Four simple steps</h2>
+    <p class="lead">You're sharing a helpful option, not selling a product. AccuView handles signup and support directly.</p>
+    <div class="cards two">
+      <div class="card"><div class="num">1</div><h3>Take a look</h3><p>Review <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a> so you know what residents and customers will see.</p></div>
+      <div class="card"><div class="num">2</div><h3>Share it</h3><p>Pass along the link or a QR card to new residents or moving customers.</p></div>
+      <div class="card"><div class="num">3</div><h3>They decide</h3><p>Interested people review AccuView and sign up directly. Nothing for your team to process.</p></div>
+      <div class="card"><div class="num">4</div><h3>Rodney sets you up</h3><p>Once you're interested, Rodney can set up a link for your location and send you a sample QR card.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="kicker">Talk to Rodney</div>
+    <h2>Interested? Let's keep it simple.</h2>
+    <p class="lead">Send a quick note and Rodney Appleton will follow up. Prefer to talk? Call <a href="tel:+12095873117"><b>209-587-3117</b></a>.</p>
+
+    <form id="partnerForm" novalidate>
+      <div class="form-body">
+        <div class="row two">
+          <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div><label for="f-company">Company or property</label><input id="f-company" name="company" autocomplete="organization" required></div>
+        </div>
+        <div class="row two">
+          <div><label for="f-type">I am a…</label>
+            <select id="f-type" name="audience" required>
+              <option value="">Choose one</option>
+              <option>Apartment / property management</option>
+              <option>Property-management company (multiple communities)</option>
+              <option>Truck rental / moving business</option>
+              <option>Other</option>
+            </select></div>
+          <div><label for="f-city">City / state</label><input id="f-city" name="city_state" autocomplete="address-level2" required></div>
+        </div>
+        <div class="row two">
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="row">
+          <div><label for="f-msg">Message <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" placeholder="Tell us about your property or location, or who handles move-in materials."></textarea></div>
+        </div>
+        <button class="btn btn-gold" type="submit">Send to Rodney</button>
+        <div class="err" id="formErr">Something went wrong. Please call Rodney at 209-587-3117.</div>
+        <p class="fine">No payment, signup, or account needed. Rodney will reach out personally.</p>
+      </div>
+      <div class="ok" id="formOk">
+        <div class="check"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#12a150" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3>Thanks — Rodney will follow up.</h3>
+        <p>Want to see it now? Visit <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Questions</div>
+    <h2>Frequently asked</h2>
+    <details><summary>What does it cost residents or customers?</summary><p>AccuView TV is $39.95/month, with a 7-day money-back guarantee. No contract and no credit check.</p></details>
+    <details><summary>Does our team have to sell it?</summary><p>No. You simply share the link or a QR card. Residents and customers review AccuView and sign up on their own.</p></details>
+    <details><summary>Can we start with one community or location?</summary><p>Yes. Starting with one property or one location is the easiest way to see if it's a good fit.</p></details>
+    <details><summary>Does this change our move-in or rental process?</summary><p>No. It's one line and a link in the materials you already use, or a small card at the counter.</p></details>
+    <details><summary>Who do we contact?</summary><p>Rodney Appleton — call <a href="tel:+12095873117">209-587-3117</a> or use the form above.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
+    <div>Questions? <a href="tel:+12095873117">Rodney Appleton · 209-587-3117</a></div>
+  </div>
+</footer>
+
+<script>
+/* ===== FORM SETUP =====
+   Paste a form endpoint below to receive submissions directly
+   (a GoHighLevel inbound webhook URL from Automations, or a Formspree URL).
+   If left empty, the form opens a pre-filled email to rodney@nevercable.com instead. */
+var FORM_ENDPOINT = "";
+var FORM_EMAIL = "rodney@nevercable.com";
+
+document.querySelectorAll('a[data-type]').forEach(function(a){
+  a.addEventListener('click',function(){ var s=document.getElementById('f-type'); if(s){ for(var i=0;i<s.options.length;i++){ if(s.options[i].text===a.dataset.type){ s.selectedIndex=i; } } } });
+});
+
+document.getElementById('partnerForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target, ok=true;
+  f.querySelectorAll('[required]').forEach(function(el){ var bad=!el.value.trim()||(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value)); el.style.borderColor=bad?'#d92d20':''; if(bad&&ok){ok=false;el.focus();} });
+  if(!ok) return;
+  var data={}; new FormData(f).forEach(function(v,k){data[k]=v;});
+  data.source='AccuView partner page';
+  function done(){ f.querySelector('.form-body').style.display='none'; document.getElementById('formOk').style.display='block'; }
+  if(FORM_ENDPOINT){
+    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ if(!r.ok) throw 0; done(); })
+      .catch(function(){ document.getElementById('formErr').style.display='block'; });
+  } else {
+    var body='Name: '+data.name+'\nCompany/Property: '+data.company+'\nType: '+data.audience+'\nCity/State: '+data.city_state+'\nEmail: '+data.email+'\nPhone: '+(data.phone||'')+'\n\n'+(data.message||'');
+    window.location.href='mailto:'+FORM_EMAIL+'?subject='+encodeURIComponent('AccuView partner inquiry — '+data.company)+'&body='+encodeURIComponent(body);
+    done();
+  }
+});
+</script>
+</body>
+</html>
