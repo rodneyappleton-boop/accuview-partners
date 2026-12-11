@@ -2,306 +2,551 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AccuView TV — A Simple TV Option for People Moving In</title>
-<meta name="description" content="Apartment teams and moving businesses: share AccuView TV with new residents and customers. Live TV, live sports, movies and shows for $39.95/month.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MoveInTV | AccuView TV Move-In Partner Program</title>
+<meta name="description" content="For apartment communities, property managers, U-Haul dealers, Penske locations, truck rental and moving companies: give your customers live TV the day they move in. Powered by AccuView TV.">
+<meta name="theme-color" content="#060a16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0b1a33; --navy2:#122647; --blue:#1d6fe8; --blue2:#3d8bff;
-  --gold:#ffc72c; --gold2:#ffb300; --ink:#0f172a; --muted:#5b6476;
-  --line:#e3e8f0; --bg:#f6f8fc; --white:#fff; --r:18px;
+  --bg:#060a16; --bg2:#0a1022; --panel:rgba(255,255,255,.04); --panel2:rgba(255,255,255,.065);
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --text:#eef2fb; --soft:#a8b3cc; --dim:#7a86a3;
+  --gold:#f2c45a; --gold2:#ffdf8f; --gold3:#c99a2e; --blue:#3b7bff; --blue2:#7aa6ff;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,header,footer{position:relative;z-index:1}
 img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1.2 inherit;font-family:inherit;padding:15px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;min-height:52px;text-align:center}
-.btn:active{transform:scale(.98)}
-.btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 8px 22px rgba(255,199,44,.35)}
-.btn-gold:hover{background:var(--gold2)}
-.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35)}
-.btn-ghost:hover{border-color:#fff}
-.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(29,111,232,.3)}
-.btn-blue:hover{background:var(--blue2)}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+.gold{color:var(--gold)}
+.serif{font-family:var(--serif)}
+em.it{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--gold2)}
 
-/* header */
-header{background:var(--navy);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.08)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-header img{height:40px;width:auto}
-header a.call{color:#fff;font-weight:600;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:6px;white-space:nowrap}
-header a.call span{color:var(--gold)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15.5px/1 var(--sans);letter-spacing:.01em;padding:17px 26px;border-radius:14px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:0 0 18px}
+.btn-gold{background:linear-gradient(180deg,#ffe29a 0%,#f2c45a 45%,#d9a53a 100%);color:#1a1405;box-shadow:0 10px 30px -8px rgba(242,196,90,.55),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(242,196,90,.7),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-glass{background:rgba(255,255,255,.06);border-color:var(--line2);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-glass:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
 
-/* hero */
-.hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(29,111,232,.45),transparent 60%),linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:44px 0 56px;overflow:hidden}
-.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:rgba(255,199,44,.12);border:1px solid rgba(255,199,44,.35);padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.hero h1{font-size:clamp(32px,8vw,56px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p.sub{font-size:clamp(17px,4.4vw,20px);color:#cfdaf0;max-width:620px;margin-bottom:26px}
-.hero p.sub b{color:#fff}
-.picker-label{font-size:14px;font-weight:600;color:#9fb2d6;margin-bottom:10px}
-.picker{display:grid;grid-template-columns:1fr;gap:12px;max-width:640px;margin-bottom:22px}
-.pick{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;text-decoration:none;color:#fff;transition:border-color .15s,background .15s}
-.pick:hover{border-color:var(--gold);background:rgba(255,199,44,.08)}
-.pick .ic{flex:0 0 46px;height:46px;border-radius:12px;background:var(--gold);display:grid;place-items:center}
-.pick .ic svg{width:26px;height:26px}
-.pick b{display:block;font-size:17px}
-.pick small{display:block;color:#a9b8d4;font-size:14px}
-.pick .arr{margin-left:auto;color:var(--gold);font-size:22px}
-.hero .see{display:block;color:#fff;font-weight:600;font-size:15px}
-.hero .see a{color:var(--gold);text-underline-offset:3px}
-@media(min-width:720px){.picker{grid-template-columns:1fr 1fr}.hero{padding:70px 0 80px}}
+/* ---------- header ---------- */
+header.top{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+header.top.scrolled{background:rgba(6,10,22,.72);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:38px;width:auto;filter:drop-shadow(0 4px 14px rgba(59,123,255,.35))}
+.brand .wm{display:flex;flex-direction:column;line-height:1.05}
+.brand .wm b{font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:-.01em}
+.brand .wm b span{color:var(--gold)}
+.brand .wm small{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.nav-links{display:none;gap:30px;font-size:14px;font-weight:500;color:var(--soft)}
+.nav-links a:hover{color:#fff}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.nav-cta .btn{padding:12px 18px;font-size:14px;border-radius:12px}
+.nav-cta .hide-sm{display:none}
+@media(min-width:980px){.nav-links{display:flex}.nav-cta .hide-sm{display:inline-flex}}
 
-/* sections */
-section{padding:56px 0}
-.alt{background:var(--bg)}
-.kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
-h2{font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:800;letter-spacing:-.015em;margin-bottom:12px}
-.lead{color:var(--muted);font-size:17px;max-width:640px;margin-bottom:26px}
-.cards{display:grid;gap:14px}
-@media(min-width:720px){.cards.three{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 2px 10px rgba(15,23,42,.04)}
-.card .num{width:34px;height:34px;border-radius:10px;background:#e8f0fe;color:var(--blue);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
-.card h3{font-size:18px;margin-bottom:6px}
-.card p{color:var(--muted);font-size:15.5px}
-.cta-row{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
-.note{margin-top:16px;font-size:15px;color:var(--muted);background:#fff8e1;border:1px solid #ffe7a3;border-radius:12px;padding:12px 14px}
-.note b{color:var(--ink)}
+/* ---------- hero ---------- */
+.hero{position:relative;padding:130px 0 70px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;z-index:-2;
+  background:
+   radial-gradient(42% 50% at 78% 22%,rgba(59,123,255,.38),transparent 70%),
+   radial-gradient(34% 40% at 12% 8%,rgba(242,196,90,.20),transparent 70%),
+   radial-gradient(50% 60% at 50% 100%,rgba(30,58,138,.35),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent 75%);-webkit-mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent 75%)}
+.hero-grid{display:grid;gap:50px;align-items:center}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.12fr .88fr;gap:40px}.hero{padding:160px 0 100px}}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line2);font-size:13px;font-weight:500;color:var(--soft);margin-bottom:26px}
+.badge i{font-style:normal;background:linear-gradient(180deg,#ffe29a,#e0ad41);color:#1a1405;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,9.4vw,76px);line-height:1.02;letter-spacing:-.025em;margin-bottom:24px}
+h1 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#fff1c7 0%,#f2c45a 40%,#d39b2c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.hero p.lede{font-size:clamp(17px,4.3vw,20px);color:var(--soft);max-width:590px;margin-bottom:34px}
+.hero p.lede b{color:#fff;font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero-ctas .btn{flex:1 1 auto}
+@media(min-width:560px){.hero-ctas .btn{flex:0 0 auto}}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13.5px;color:var(--dim);font-weight:500}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:16px;height:16px;color:var(--gold)}
+
+/* hero visual: the counter card */
+.stage{position:relative;height:500px;perspective:1400px;max-width:460px;margin:0 auto;width:100%}
+.card3d{position:absolute;left:50%;top:50%;width:300px;height:420px;transform:translate(-50%,-50%) rotateY(-14deg) rotateX(6deg) rotateZ(2deg);border-radius:26px;
+  background:linear-gradient(160deg,#121b36 0%,#0b1226 55%,#0a0f1f 100%);border:1px solid rgba(242,196,90,.45);
+  box-shadow:0 60px 120px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.04) inset,0 30px 80px -40px rgba(59,123,255,.6);padding:26px;overflow:hidden;animation:float 7s ease-in-out infinite}
+.card3d::before{content:"";position:absolute;inset:-40% -60% auto auto;width:260px;height:260px;background:radial-gradient(circle,rgba(242,196,90,.28),transparent 65%)}
+.card3d::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.08) 45%,transparent 60%);transform:translateX(-100%);animation:sheen 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,-50%) rotateY(-14deg) rotateX(6deg) rotateZ(2deg)}50%{transform:translate(-50%,-53%) rotateY(-10deg) rotateX(4deg) rotateZ(1deg)}}
+@keyframes sheen{0%,55%{transform:translateX(-100%)}80%,100%{transform:translateX(100%)}}
+.cc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;position:relative}
+.cc-top img{height:34px}
+.cc-top span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;border:1px solid rgba(242,196,90,.4);padding:5px 9px;border-radius:999px}
+.cc-h{font-family:var(--serif);font-size:30px;line-height:1.05;font-weight:600;margin-bottom:10px;position:relative}
+.cc-h em{font-style:italic;color:var(--gold2);font-weight:500}
+.cc-p{font-size:13px;color:var(--soft);margin-bottom:18px;position:relative}
+.cc-qr{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:12px;position:relative}
+.cc-qr svg{width:92px;height:92px;flex:0 0 92px}
+.cc-qr div{color:#0b1226;font-size:12px;line-height:1.35}
+.cc-qr div b{display:block;font-size:18px;font-weight:700;letter-spacing:-.02em}
+.cc-foot{margin-top:16px;font-size:11px;color:var(--dim);letter-spacing:.04em;position:relative}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:rgba(14,20,40,.78);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 50px -20px rgba(0,0,0,.7);font-size:13px;font-weight:600;white-space:nowrap}
+.chip small{display:block;color:var(--dim);font-weight:500;font-size:11.5px}
+.chip .dot{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(242,196,90,.14);color:var(--gold);flex:0 0 34px}
+.chip .dot svg{width:18px;height:18px}
+.chip.c1{top:28px;left:0;animation:bob 6s ease-in-out infinite}
+.chip.c2{bottom:70px;right:0;animation:bob 7s ease-in-out infinite .8s}
+.chip.c3{bottom:8px;left:6px;animation:bob 8s ease-in-out infinite 1.6s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:400px){.cc-qr svg{width:80px;height:80px;flex-basis:80px}.cc-qr div b{font-size:16px}.chip.c1{left:-4px}.chip.c2{right:-4px}.card3d{width:270px;height:400px;padding:22px}.cc-h{font-size:27px}}
+
+/* ---------- audience strip ---------- */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.015);overflow:hidden}
+.strip .label{text-align:center;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);font-weight:600;padding-top:22px}
+.marquee{display:flex;gap:0;width:max-content;animation:scroll 38s linear infinite;padding:18px 0 24px}
+.marquee span{display:flex;align-items:center;gap:18px;padding:0 18px;font-family:var(--serif);font-size:clamp(20px,4.6vw,26px);font-weight:500;color:#dfe6f6;white-space:nowrap}
+.marquee span::after{content:"✦";color:var(--gold);font-size:14px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section.s{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,7vw,54px);line-height:1.06;letter-spacing:-.02em;margin-bottom:18px}
+h2 em{font-style:italic;font-weight:500;color:var(--gold2)}
+.sub{color:var(--soft);font-size:clamp(16.5px,4vw,18.5px);max-width:640px}
+.head{margin-bottom:52px}
+.head.center{text-align:center}
+.head.center .sub{margin:0 auto}
+.head.center .eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* the moment */
+.moment{display:grid;gap:18px}
+@media(min-width:860px){.moment{grid-template-columns:repeat(3,1fr)}}
+.mcard{position:relative;padding:30px 26px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line);overflow:hidden}
+.mcard .k{font-family:var(--serif);font-size:58px;line-height:1;font-weight:500;font-style:italic;color:transparent;-webkit-text-stroke:1px rgba(242,196,90,.55);margin-bottom:14px}
+.mcard h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.mcard p{color:var(--soft);font-size:15.5px}
+
+/* audience tabs */
+.tabs{display:inline-flex;padding:6px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:30px;width:100%;max-width:640px}
+.tab{flex:1;padding:14px 12px;border-radius:12px;border:0;background:transparent;color:var(--soft);font:600 14.5px/1.2 var(--sans);cursor:pointer;transition:all .25s}
+.tab.on{background:linear-gradient(180deg,#ffe29a,#e5b04a);color:#1a1405;box-shadow:0 8px 24px -10px rgba(242,196,90,.7)}
+.pane{display:none}
+.pane.on{display:grid;gap:22px;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(min-width:980px){.pane.on{grid-template-columns:1fr 1fr;gap:28px}}
+.feature{border-radius:26px;padding:34px 30px;background:radial-gradient(120% 80% at 100% 0%,rgba(59,123,255,.22),transparent 55%),linear-gradient(180deg,#0f1730,#0a1124);border:1px solid var(--line2);position:relative;overflow:hidden}
+.feature .who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.feature .who span{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(242,196,90,.1);border:1px solid rgba(242,196,90,.3);color:var(--gold2)}
+.feature h3{font-family:var(--serif);font-size:clamp(28px,6vw,38px);line-height:1.1;font-weight:600;margin-bottom:14px;letter-spacing:-.015em}
+.feature h3 em{font-style:italic;color:var(--gold2);font-weight:500}
+.feature p{color:var(--soft);font-size:16.5px;margin-bottom:24px}
+.quote{border-left:2px solid var(--gold);padding:14px 18px;background:rgba(255,255,255,.04);border-radius:0 14px 14px 0;font-family:var(--serif);font-style:italic;font-size:17px;color:#e9edf8}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:6px;font-weight:600}
+.touch{display:grid;gap:14px}
+.tp{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.tp .ic{flex:0 0 48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(160deg,rgba(242,196,90,.22),rgba(242,196,90,.06));border:1px solid rgba(242,196,90,.3);color:var(--gold)}
+.tp .ic svg{width:22px;height:22px}
+.tp h4{font-size:16.5px;font-weight:600;margin-bottom:4px}
+.tp p{color:var(--soft);font-size:15px}
+
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:st}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{position:relative;padding:30px 24px 28px;border-radius:22px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.step .n{font-family:var(--serif);font-size:15px;font-weight:600;color:#1a1405;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#ffe29a,#e0ad41);margin-bottom:18px;box-shadow:0 0 0 6px rgba(242,196,90,.1)}
+.step h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.step p{color:var(--soft);font-size:15px}
 
 /* product */
-.product{background:var(--navy);color:#fff}
-.product .kicker{color:var(--gold)}
-.product .lead{color:#c3cfe6}
-.price{display:flex;align-items:baseline;gap:6px;margin:4px 0 22px}
-.price b{font-size:54px;font-weight:800;color:var(--gold);line-height:1}
-.price span{color:#c3cfe6;font-size:18px}
-.feats{display:grid;gap:10px}
-@media(min-width:720px){.feats{grid-template-columns:1fr 1fr}}
-.feat{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px 16px}
-.feat svg{flex:0 0 22px;width:22px;height:22px;margin-top:2px}
-.feat b{display:block}
-.feat small{color:#b6c3dc;font-size:14px}
-.slogan{margin-top:22px;font-weight:700;color:var(--gold);font-size:18px}
+.product{display:grid;gap:26px;align-items:stretch}
+@media(min-width:980px){.product{grid-template-columns:.9fr 1.1fr}}
+.price-card{border-radius:28px;padding:38px 32px;position:relative;overflow:hidden;
+  background:radial-gradient(90% 70% at 0% 0%,rgba(242,196,90,.22),transparent 60%),radial-gradient(80% 80% at 100% 100%,rgba(59,123,255,.25),transparent 60%),#0c1329;border:1px solid rgba(242,196,90,.35)}
+.price-card img{height:46px;margin-bottom:28px}
+.price-card .p{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.price-card .p b{font-family:var(--serif);font-size:clamp(64px,15vw,84px);font-weight:600;letter-spacing:-.03em;line-height:1;background:linear-gradient(180deg,#fff3cf,#f2c45a 60%,#c99a2e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price-card .p span{color:var(--soft);font-size:18px}
+.price-card .what{font-size:17px;color:#e3e9f7;margin-bottom:26px}
+.price-card .since{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--gold2);padding:8px 14px;border-radius:999px;background:rgba(242,196,90,.1);border:1px solid rgba(242,196,90,.3)}
+.price-card .slogan{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:22px;color:#fff}
+.fgrid{display:grid;gap:14px}
+@media(min-width:600px){.fgrid{grid-template-columns:1fr 1fr}}
+.f{padding:24px;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.f .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(59,123,255,.14);border:1px solid rgba(122,166,255,.3);color:var(--blue2);margin-bottom:16px}
+.f .ic svg{width:21px;height:21px}
+.f h3{font-size:17px;font-weight:600;margin-bottom:6px}
+.f p{color:var(--soft);font-size:14.5px}
 
-/* form */
-form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(15,23,42,.06);max-width:720px}
-.row{display:grid;gap:14px;margin-bottom:14px}
-@media(min-width:640px){.row.two{grid-template-columns:1fr 1fr}}
-label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
-label .opt{font-weight:400;color:var(--muted)}
-input,select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:#fbfcfe;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;outline:none;transition:border-color .15s,box-shadow .15s}
-input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(29,111,232,.12);background:#fff}
-textarea{min-height:110px;resize:vertical}
-form .btn{width:100%;margin-top:6px}
-.fine{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
-.ok{display:none;text-align:center;padding:30px 10px}
-.ok .check{width:64px;height:64px;border-radius:50%;background:#e7f8ee;display:grid;place-items:center;margin:0 auto 14px}
-.ok h3{font-size:24px;margin-bottom:6px}
-.ok p{color:var(--muted)}
-.err{display:none;margin-top:12px;color:#b42318;font-size:14px;text-align:center}
+/* why partners */
+.why{display:grid;gap:16px}
+@media(min-width:860px){.why{grid-template-columns:repeat(3,1fr)}}
+.w{padding:28px 26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.w h3{font-family:var(--serif);font-size:24px;font-weight:600;margin-bottom:8px}
+.w h3 em{font-style:italic;color:var(--gold2);font-weight:500}
+.w p{color:var(--soft);font-size:15.5px}
+.reward{margin-top:18px;padding:22px 24px;border-radius:20px;border:1px dashed rgba(242,196,90,.4);background:rgba(242,196,90,.05);color:#e7ebf6;font-size:15.5px;display:flex;gap:14px;align-items:flex-start}
+.reward svg{flex:0 0 22px;width:22px;height:22px;color:var(--gold);margin-top:2px}
+.reward small{display:block;color:var(--dim);font-size:13px;margin-top:4px}
+
+/* booking */
+.book{display:grid;gap:22px}
+@media(min-width:980px){.book{grid-template-columns:.82fr 1.18fr;align-items:start}}
+@media(max-width:979px){.book .cal{order:-1}}
+.contact-card{border-radius:28px;padding:34px 30px;background:radial-gradient(100% 60% at 0% 0%,rgba(242,196,90,.18),transparent 60%),#0c1329;border:1px solid var(--line2)}
+.contact-card h3{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.1;margin-bottom:10px}
+.contact-card h3 em{font-style:italic;color:var(--gold2);font-weight:500}
+.contact-card p{color:var(--soft);margin-bottom:26px}
+.person{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:22px}
+.person .av{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center 20%;flex:0 0 64px;border:2px solid var(--gold);box-shadow:0 0 0 4px rgba(242,196,90,.15)}
+.person b{display:block;font-size:16.5px}
+.person small{color:var(--dim);font-size:13.5px}
+.cbtns{display:grid;gap:12px}
+.cbtns .btn{width:100%;padding:19px 20px;font-size:16px}
+.num-big{display:block;text-align:center;margin-top:18px;font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.01em}
+.num-big small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;margin-bottom:4px}
+.cal{border-radius:28px;padding:14px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid var(--line2);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.cal .calhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 16px}
+.cal .calhead b{font-family:var(--serif);font-size:22px;font-weight:600}
+.cal .calhead span{font-size:12.5px;color:var(--gold2);font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid rgba(242,196,90,.35);background:rgba(242,196,90,.08);white-space:nowrap}
+.cal .frame{background:#fff;border-radius:20px;overflow:hidden}
+.cal iframe{width:100%;min-height:720px;border:0;display:block}
 
 /* faq */
-details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:10px}
-summary{cursor:pointer;list-style:none;font-weight:600;font-size:16.5px;padding:17px 28px 17px 0;position:relative}
+.faq{max-width:820px;margin:0 auto}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-family:var(--serif);font-size:clamp(19px,4.6vw,22px);font-weight:500}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;color:var(--blue);font-weight:500}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);padding:0 0 17px;font-size:15.5px}
+summary .pm{flex:0 0 34px;height:34px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:var(--gold);transition:transform .3s}
+details[open] summary .pm{transform:rotate(45deg);border-color:rgba(242,196,90,.5)}
+details p{color:var(--soft);padding:0 4px 24px;font-size:16px;max-width:700px}
 
-footer{background:var(--navy);color:#9fb2d6;padding:34px 0;font-size:14px}
-footer .wrap{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-footer img{height:36px;width:auto}
-footer a{color:#fff;text-decoration:none;font-weight:600}
-@media(min-width:720px){footer .wrap{flex-direction:row;justify-content:space-between;align-items:center}}
+/* final */
+.final{text-align:center;padding:110px 0 120px;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 50% 50%,rgba(242,196,90,.16),transparent 70%),radial-gradient(60% 80% at 50% 120%,rgba(59,123,255,.3),transparent 70%)}
+.final h2{max-width:840px;margin:0 auto 18px}
+.final .sub{margin:0 auto 34px}
+.final .hero-ctas{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--dim);font-size:13.5px}
+@media(min-width:980px){footer{padding-bottom:44px}}
+.foot{display:grid;gap:22px}
+@media(min-width:860px){.foot{grid-template-columns:1fr auto;align-items:center}}
+.foot .legal{font-size:12px;line-height:1.6;max-width:760px;color:#5f6a85}
+.foot a{color:var(--soft)}
+
+/* mobile action bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:8px;border-radius:20px;background:rgba(10,15,32,.82);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid var(--line2);box-shadow:0 20px 50px -10px rgba(0,0,0,.7);transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.mbar.show{transform:none}
+.mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 4px;border-radius:14px;font-size:12.5px;font-weight:600;color:#e9eefb;background:rgba(255,255,255,.05)}
+.mbar a svg{width:20px;height:20px}
+.mbar a.pri{background:linear-gradient(180deg,#ffe29a,#e0ad41);color:#1a1405;flex-direction:row;font-size:14px}
+@media(min-width:980px){.mbar{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
-    <a class="call" href="tel:+12095873117">Rodney <span>209-587-3117</span></a>
+<header class="top" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
+      <span class="wm"><b>MoveIn<span>TV</span></b><small>Partner Program</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#partners">Who it's for</a>
+      <a href="#how">How it works</a>
+      <a href="#accuview">AccuView TV</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-glass hide-sm" href="sms:+12095873117">Text Rodney</a>
+      <a class="btn btn-gold" href="#book">Book a call</a>
+    </div>
   </div>
 </header>
 
+<main>
+<!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">For apartment teams &amp; moving businesses</div>
-    <h1>New home. New TV.<br><em>One simple option to share.</em></h1>
-    <p class="sub">People who just moved still need TV at their new place. <b>AccuView TV</b> is live TV, live sports, movies, and shows for <b>$39.95/month</b> — and you can point them to it in seconds.</p>
-
-    <div class="picker-label">Which best describes you?</div>
-    <div class="picker">
-      <a class="pick" href="#apartments">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M15 9h3a1 1 0 0 1 1 1v11"/><path d="M8 8h1M11 8h1M8 12h1M11 12h1M8 16h1M11 16h1"/></svg></span>
-        <span><b>I manage apartments</b><small>Leasing teams &amp; property managers</small></span>
-        <span class="arr">→</span>
-      </a>
-      <a class="pick" href="#movers">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></span>
-        <span><b>I help people move</b><small>Truck-rental dealers &amp; movers</small></span>
-        <span class="arr">→</span>
-      </a>
-    </div>
-    <div class="see">See what residents and customers would see: <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a></div>
-  </div>
-</section>
-
-<section id="apartments">
-  <div class="wrap">
-    <div class="kicker">For apartment &amp; property-management teams</div>
-    <h2>Add AccuView to your move-in packet</h2>
-    <p class="lead">Your new residents are choosing TV service right after they get their keys. Give them one simple option in the materials you already send.</p>
-    <div class="cards three">
-      <div class="card"><div class="num">1</div><h3>Welcome email or packet</h3><p>Add one line and a link to the welcome email or move-in packet your team already sends.</p></div>
-      <div class="card"><div class="num">2</div><h3>Start with one community</h3><p>Try it at a single property first. Roll it out to more communities only if it helps your residents.</p></div>
-      <div class="card"><div class="num">3</div><h3>No change to your workflow</h3><p>No setup, no selling, no extra steps for your leasing team. Residents review and sign up on their own.</p></div>
-    </div>
-    <div class="note"><b>Not the right person?</b> Just let us know who handles move-in materials or local partnerships, and Rodney will reach out to them.</div>
-    <div class="cta-row"><a class="btn btn-blue" href="#contact" data-type="Apartment / property management">Add AccuView to your move-in packet</a></div>
-  </div>
-</section>
-
-<section id="movers" class="alt">
-  <div class="wrap">
-    <div class="kicker">For truck-rental dealers, rental businesses &amp; movers</div>
-    <h2>Share it with customers at pickup</h2>
-    <p class="lead">Your customers are heading to a new home and will be choosing TV when they get there. A quick mention at pickup or in your follow-up is all it takes.</p>
-    <div class="cards three">
-      <div class="card"><div class="num">1</div><h3>At pickup or after the move</h3><p>Share it at the counter when they grab the keys, or include it in your post-move follow-up.</p></div>
-      <div class="card"><div class="num">2</div><h3>Right moment, useful tip</h3><p>Customers are already setting up a new home. A simple TV option is genuinely helpful.</p></div>
-      <div class="card"><div class="num">3</div><h3>One link or one card</h3><p>Keep it simple: a single link or a small QR card on the counter. Nothing to explain or sell.</p></div>
-    </div>
-    <div class="cta-row"><a class="btn btn-blue" href="#contact" data-type="Truck rental / moving business">Share it with customers at pickup</a></div>
-  </div>
-</section>
-
-<section class="product">
-  <div class="wrap">
-    <div class="kicker">What AccuView TV is</div>
-    <h2>Live TV, live sports, movies, and shows</h2>
-    <div class="price"><b>$39.95</b><span>/month</span></div>
-    <div class="feats">
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>15,000+ live channels</b><small>Local stations, sports, news, and premium channels</small></span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>7-day money-back guarantee</b><small>Try it for a week, risk-free</small></span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>No contract</b><small>Month to month</small></span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc72c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>No credit check</b><small>Nothing to qualify for</small></span></div>
-    </div>
-    <div class="slogan">Live TV Your Way.</div>
-    <div class="cta-row"><a class="btn btn-gold" href="http://buyaccuviewtv.com" target="_blank" rel="noopener">See it at buyaccuviewtv.com</a></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="kicker">How it works for partners</div>
-    <h2>Four simple steps</h2>
-    <p class="lead">You're sharing a helpful option, not selling a product. AccuView handles signup and support directly.</p>
-    <div class="cards two">
-      <div class="card"><div class="num">1</div><h3>Take a look</h3><p>Review <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a> so you know what residents and customers will see.</p></div>
-      <div class="card"><div class="num">2</div><h3>Share it</h3><p>Pass along the link or a QR card to new residents or moving customers.</p></div>
-      <div class="card"><div class="num">3</div><h3>They decide</h3><p>Interested people review AccuView and sign up directly. Nothing for your team to process.</p></div>
-      <div class="card"><div class="num">4</div><h3>Rodney sets you up</h3><p>Once you're interested, Rodney can set up a link for your location and send you a sample QR card.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="alt">
-  <div class="wrap">
-    <div class="kicker">Talk to Rodney</div>
-    <h2>Interested? Let's keep it simple.</h2>
-    <p class="lead">Send a quick note and Rodney Appleton will follow up. Prefer to talk? Call <a href="tel:+12095873117"><b>209-587-3117</b></a>.</p>
-
-    <form id="partnerForm" novalidate>
-      <div class="form-body">
-        <div class="row two">
-          <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-          <div><label for="f-company">Company or property</label><input id="f-company" name="company" autocomplete="organization" required></div>
-        </div>
-        <div class="row two">
-          <div><label for="f-type">I am a…</label>
-            <select id="f-type" name="audience" required>
-              <option value="">Choose one</option>
-              <option>Apartment / property management</option>
-              <option>Property-management company (multiple communities)</option>
-              <option>Truck rental / moving business</option>
-              <option>Other</option>
-            </select></div>
-          <div><label for="f-city">City / state</label><input id="f-city" name="city_state" autocomplete="address-level2" required></div>
-        </div>
-        <div class="row two">
-          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-        </div>
-        <div class="row">
-          <div><label for="f-msg">Message <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" placeholder="Tell us about your property or location, or who handles move-in materials."></textarea></div>
-        </div>
-        <button class="btn btn-gold" type="submit">Send to Rodney</button>
-        <div class="err" id="formErr">Something went wrong. Please call Rodney at 209-587-3117.</div>
-        <p class="fine">No payment, signup, or account needed. Rodney will reach out personally.</p>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge"><i>Partners</i> Apartments · U-Haul dealers · Penske · Truck rental</div>
+      <h1>Every move ends with one question: <em>“What are we watching tonight?”</em></h1>
+      <p class="lede">MoveInTV puts <b>AccuView TV</b> in front of your customers at the exact moment they need it: the move-in packet, the rental counter, the post-move follow-up. <b>Live TV, live sports, movies, and shows for $39.95/month.</b></p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a 15-minute call</a>
+        <a class="btn btn-glass" href="tel:+12095873117"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call or text 209-587-3117</a>
       </div>
-      <div class="ok" id="formOk">
-        <div class="check"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#12a150" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-        <h3>Thanks — Rodney will follow up.</h3>
-        <p>Want to see it now? Visit <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a>.</p>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No cost to partners</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nothing to sell</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Serving customers since 2018</span>
       </div>
-    </form>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="card3d">
+        <div class="cc-top">
+          <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="">
+          <span>Welcome home</span>
+        </div>
+        <div class="cc-h">Just moved in?<br><em>Live TV tonight.</em></div>
+        <div class="cc-p">Live TV, live sports, movies, and shows. No contract. No credit check.</div>
+        <div class="cc-qr">
+          <svg viewBox="0 0 29 29" shape-rendering="crispEdges"><rect width="29" height="29" fill="#fff"/><g fill="#0b1226"><path d="M1 1h7v7H1zM21 1h7v7h-7zM1 21h7v7H1z"/></g><g fill="#fff"><path d="M2 2h5v5H2zM22 2h5v5h-5zM2 22h5v5H2z"/></g><g fill="#0b1226"><path d="M3 3h3v3H3zM23 3h3v3h-3zM3 23h3v3H3z"/><path d="M10 1h1v2h-1zM12 2h2v1h-2zM15 1h1v3h-1zM17 2h2v2h-2zM10 5h2v1h-2zM13 5h1v2h-1zM16 6h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM17 9h2v2h-2zM1 10h2v1H1zM4 10h1v2H4zM6 11h3v1H6zM10 10h2v2h-2zM13 11h1v1h-1zM15 10h1v3h-1zM20 10h2v1h-2zM23 11h1v2h-1zM25 10h3v1h-3zM2 13h2v2H2zM6 14h1v2H6zM8 13h3v1H8zM12 14h2v1h-2zM17 13h3v1h-3zM21 14h1v1h-1zM24 13h1v1h-1zM26 14h2v2h-2zM1 17h1v2H1zM3 17h3v1H3zM8 16h1v3H8zM10 17h2v1h-2zM13 16h2v2h-2zM16 17h1v1h-1zM18 16h2v2h-2zM21 17h3v1h-3zM25 18h1v1h-1zM10 20h1v2h-1zM12 21h2v1h-2zM15 20h3v1h-3zM19 20h1v3h-1zM21 21h2v2h-2zM24 20h1v1h-1zM26 21h2v1h-2zM10 23h3v1h-3zM14 23h1v2h-1zM16 24h2v1h-2zM22 24h1v2h-1zM24 23h2v1h-2zM27 24h1v3h-1zM10 26h2v2h-2zM13 26h1v1h-1zM15 27h3v1h-3zM19 26h2v1h-2zM22 27h3v1h-3z"/></g></svg>
+          <div><small>AccuView TV</small><b>$39.95/mo</b>Scan to see channels &amp; sign up</div>
+        </div>
+        <div class="cc-foot">7-day money-back guarantee</div>
+      </div>
+      <div class="chip c1"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="m17 2-5 5-5-5"/></svg></span><span>15,000+ live channels<small>Local, sports, news &amp; premium</small></span></div>
+      <div class="chip c2"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span>7-day guarantee<small>Money back, no questions</small></span></div>
+      <div class="chip c3"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></span><span>Handed out at move-in<small>Packet · counter · follow-up</small></span></div>
+    </div>
   </div>
 </section>
 
-<section>
+<!-- AUDIENCE STRIP -->
+<div class="strip">
+  <div class="label">Built for the businesses that hand over the keys</div>
+  <div class="marquee" aria-label="Apartment communities, property management companies, U-Haul dealers, Penske locations, truck and trailer rental, moving companies">
+    <span>Apartment Communities</span><span>Property Management</span><span>U-Haul Dealers</span><span>Penske Locations</span><span>Truck &amp; Trailer Rental</span><span>Moving Companies</span><span>Leasing Teams</span>
+    <span>Apartment Communities</span><span>Property Management</span><span>U-Haul Dealers</span><span>Penske Locations</span><span>Truck &amp; Trailer Rental</span><span>Moving Companies</span><span>Leasing Teams</span>
+  </div>
+</div>
+
+<!-- THE MOMENT -->
+<section class="s">
   <div class="wrap">
-    <div class="kicker">Questions</div>
-    <h2>Frequently asked</h2>
-    <details><summary>What does it cost residents or customers?</summary><p>AccuView TV is $39.95/month, with a 7-day money-back guarantee. No contract and no credit check.</p></details>
-    <details><summary>Does our team have to sell it?</summary><p>No. You simply share the link or a QR card. Residents and customers review AccuView and sign up on their own.</p></details>
-    <details><summary>Can we start with one community or location?</summary><p>Yes. Starting with one property or one location is the easiest way to see if it's a good fit.</p></details>
-    <details><summary>Does this change our move-in or rental process?</summary><p>No. It's one line and a link in the materials you already use, or a small card at the counter.</p></details>
-    <details><summary>Who do we contact?</summary><p>Rodney Appleton — call <a href="tel:+12095873117">209-587-3117</a> or use the form above.</p></details>
+    <div class="head rv">
+      <div class="eyebrow">The moment</div>
+      <h2>You're already there <em>when it matters most.</em></h2>
+      <p class="sub">Right after the keys change hands, people are setting up internet, power, and TV. You're the trusted name in that moment. MoveInTV gives you one simple, useful thing to hand them.</p>
+    </div>
+    <div class="moment">
+      <div class="mcard rv"><div class="k">01</div><h3>They just signed or picked up</h3><p>A new lease, a rental truck, a moving contract. A brand-new home is hours away.</p></div>
+      <div class="mcard rv"><div class="k">02</div><h3>TV is on the to-do list</h3><p>Setting up service is one of the first things new movers think about once the boxes are in.</p></div>
+      <div class="mcard rv"><div class="k">03</div><h3>You hand them the answer</h3><p>One card or one link. They review AccuView on their own time and sign up directly.</p></div>
+    </div>
   </div>
 </section>
+
+<!-- PARTNERS -->
+<section class="s" id="partners" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Who it's for</div>
+      <h2>Two kinds of partners. <em>One simple program.</em></h2>
+    </div>
+
+    <div class="tabs rv" role="tablist">
+      <button class="tab on" data-pane="p-truck" role="tab">U-Haul, Penske &amp; truck rental</button>
+      <button class="tab" data-pane="p-apt" role="tab">Apartments &amp; property mgmt</button>
+    </div>
+
+    <div class="pane on" id="p-truck">
+      <div class="feature">
+        <div class="who"><span>Independent U-Haul dealers</span><span>Penske locations</span><span>Truck &amp; trailer rental</span><span>Moving companies</span></div>
+        <h3>Your customers are driving to a new home. <em>Send them off with TV.</em></h3>
+        <p>Every rental is a household on the move. Keep a small MoveInTV card on the counter, or add one line to your rental confirmation or post-move follow-up. It takes seconds and gives customers something they'll actually use.</p>
+        <div class="quote"><small>What your counter team says</small>“Heading to a new place? Here's an easy option for live TV when you get there.”</div>
+      </div>
+      <div class="touch">
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></div><div><h4>At truck or trailer pickup</h4><p>A QR card at the counter or tucked in with the rental paperwork.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg></div><div><h4>In the rental confirmation</h4><p>One line and one link in the email or text your system already sends.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div><div><h4>After the move</h4><p>A helpful “settling in?” follow-up once they've returned the truck.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div><h4>Zero extra work for your crew</h4><p>No sales pitch, no setup, no inventory. Customers handle everything on their own.</p></div></div>
+      </div>
+    </div>
+
+    <div class="pane" id="p-apt">
+      <div class="feature">
+        <div class="who"><span>Apartment communities</span><span>Leasing teams</span><span>Property-management companies</span></div>
+        <h3>Your residents need TV on day one. <em>Make it part of the welcome.</em></h3>
+        <p>Add AccuView to the move-in packet or welcome email your team already sends. Start with one community, and roll it out only if it helps your residents.</p>
+        <div class="quote"><small>A line for your welcome email</small>“Need TV at your new place? Here's a simple option our residents can set up themselves.”</div>
+      </div>
+      <div class="touch">
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><div><h4>In the move-in packet</h4><p>A branded QR card alongside the keys, the parking pass and the Wi-Fi info.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg></div><div><h4>In the welcome email</h4><p>One sentence and one link. No change to your move-in workflow.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M15 9h3a1 1 0 0 1 1 1v11"/></svg></div><div><h4>Pilot at one community</h4><p>Managing a portfolio? Start at a single property before you expand.</p></div></div>
+        <div class="tp rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg></div><div><h4>Not the right person?</h4><p>Point us to whoever handles move-in materials or local partnerships.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="s" id="how">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">How it works</div>
+      <h2>Live in a day. <em>Effortless after that.</em></h2>
+      <p class="sub">You share. Customers decide. AccuView handles signup and support.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">1</div><h3>Take a 15-minute call</h3><p>Rodney walks you through it and answers your questions. No obligation.</p></div>
+      <div class="step rv"><div class="n">2</div><h3>Get your link &amp; cards</h3><p>Rodney sets up a link for your location and sends a sample QR card.</p></div>
+      <div class="step rv"><div class="n">3</div><h3>Share at your touchpoint</h3><p>Counter, packet, confirmation, or follow-up: wherever you already reach customers.</p></div>
+      <div class="step rv"><div class="n">4</div><h3>Customers sign up directly</h3><p>They review AccuView and sign up themselves. Nothing for your team to process.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCUVIEW -->
+<section class="s" id="accuview">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">What your customers get</div>
+      <h2>AccuView TV. <em>Live TV Your Way.</em></h2>
+    </div>
+    <div class="product">
+      <div class="price-card rv">
+        <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
+        <div class="p"><b>$39.95</b><span>/month</span></div>
+        <div class="what">Live TV, live sports, movies, and shows.</div>
+        <div class="since"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>We've been serving customers since 2018</div>
+        <div class="slogan">Live TV Your Way.</div>
+      </div>
+      <div class="fgrid">
+        <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="m17 2-5 5-5-5"/></svg></div><h3>15,000+ live channels</h3><p>Local stations, live sports, news, and premium channels.</p></div>
+        <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>7-day money-back guarantee</h3><p>Customers can try it for a full week, risk-free.</p></div>
+        <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>No contract</h3><p>Month to month. Customers stay because they want to.</p></div>
+        <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>No credit check</h3><p>Nothing to qualify for. Easy for people new to the area.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="s" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Why partners say yes</div>
+      <h2>A genuine extra for your customers. <em>Zero lift for your team.</em></h2>
+    </div>
+    <div class="why">
+      <div class="w rv"><h3><em>No</em> cost</h3><p>There's nothing to buy, stock, or install. You simply share a link or a card.</p></div>
+      <div class="w rv"><h3><em>No</em> selling</h3><p>Your team isn't asked to pitch anything. Customers review AccuView and decide for themselves.</p></div>
+      <div class="w rv"><h3><em>No</em> new process</h3><p>It fits into what you already do: the packet, the counter, the confirmation, the follow-up.</p></div>
+    </div>
+    <div class="reward rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg><div>Eligible partners can earn <b>$10/month for each direct referral who stays subscribed</b>, where their company's policy allows referral compensation.<small>Rodney will go over eligibility on your call.</small></div></div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="s" id="book">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Talk with Rodney</div>
+      <h2>Pick a time. <em>Fifteen minutes is all it takes.</em></h2>
+      <p class="sub">Book a quick call below, or call or text Rodney directly. Whatever's easiest for you.</p>
+    </div>
+    <div class="book">
+      <div class="contact-card rv">
+        <div class="person"><img class="av" src="https://files.leadconnectorhq.com/file/6af515f1ddcd97ce5ae3ee08/rodney-approved-headshot.jpg" alt="Rodney Appleton"><div><b>Rodney Appleton</b><small>MoveInTV Partner Program · AccuView TV</small></div></div>
+        <h3>Prefer to talk <em>right now?</em></h3>
+        <p>Call or text anytime and Rodney will get right back to you. Questions about eligibility, cards, or a pilot location are all welcome.</p>
+        <div class="cbtns">
+          <a class="btn btn-gold" href="tel:+12095873117"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call Rodney</a>
+          <a class="btn btn-glass" href="sms:+12095873117"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text Rodney</a>
+        </div>
+        <a class="num-big" href="tel:+12095873117"><small>Call or text</small>209-587-3117</a>
+      </div>
+      <div class="cal rv">
+        <div class="calhead"><b>Book your partner call</b><span>15 minutes</span></div>
+        <div class="frame">
+          <iframe src="https://api.meetpaddy.co/widget/booking/SxmIAoaE6TZ5pOO6zUz1" scrolling="no" id="SxmIAoaE6TZ5pOO6zUz1_booking" title="Book a MoveInTV partner call with Rodney Appleton" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="s" id="faq" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Questions</div>
+      <h2>Good to <em>know.</em></h2>
+    </div>
+    <div class="faq">
+      <details><summary>What does it cost my customers or residents?<span class="pm">+</span></summary><p>AccuView TV is $39.95/month with a 7-day money-back guarantee. No contract and no credit check.</p></details>
+      <details><summary>Does my team have to sell it?<span class="pm">+</span></summary><p>No. You simply share a link or a QR card. Customers review AccuView and sign up on their own, directly with AccuView.</p></details>
+      <details><summary>Is there any cost to my business?<span class="pm">+</span></summary><p>No. There's nothing to buy, stock, or install.</p></details>
+      <details><summary>Can we start with one location or one community?<span class="pm">+</span></summary><p>Yes. Starting with a single rental location or a single property is the easiest way to see if it's a fit.</p></details>
+      <details><summary>We're an independent U-Haul dealer or a Penske location. Can we take part?<span class="pm">+</span></summary><p>Yes, as long as sharing outside offers fits your agreements and company policy. Book a call and Rodney will walk through it with you.</p></details>
+      <details><summary>Who do we contact?<span class="pm">+</span></summary><p>Rodney Appleton. Call or text <a href="tel:+12095873117" class="gold">209-587-3117</a>, or book a time above.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="eyebrow">MoveInTV</div>
+    <h2>Be the one who made their first night home <em>a little easier.</em></h2>
+    <p class="sub">Fifteen minutes with Rodney is all it takes to get started.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#book">Book a 15-minute call</a>
+      <a class="btn btn-glass" href="sms:+12095873117">Text 209-587-3117</a>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer>
-  <div class="wrap">
-    <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV">
-    <div>Questions? <a href="tel:+12095873117">Rodney Appleton · 209-587-3117</a></div>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#" style="margin-bottom:14px">
+        <img src="https://vibe.filesafe.space/1776538559276111650/attachments/30ca1556-ced1-4bc6-8286-e54b9b04b3ad.png" alt="AccuView TV" style="height:32px">
+        <span class="wm"><b>MoveIn<span>TV</span></b><small>Partner Program</small></span>
+      </a>
+      <p class="legal">MoveInTV is a partner program for AccuView TV. U-Haul and Penske are trademarks of their respective owners. MoveInTV and AccuView TV are not affiliated with, sponsored by, or endorsed by U-Haul or Penske; their names are used only to describe the businesses this program serves.</p>
+    </div>
+    <div>Rodney Appleton · <a href="tel:+12095873117">209-587-3117</a> · <a href="http://buyaccuviewtv.com" target="_blank" rel="noopener">buyaccuviewtv.com</a></div>
   </div>
 </footer>
 
+<div class="mbar" id="mbar">
+  <a href="tel:+12095873117"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a href="sms:+12095873117"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
+  <a class="pri" href="#book">Book a call</a>
+</div>
+
+<script src="https://api.meetpaddy.co/js/form_embed.js" type="text/javascript"></script>
 <script>
-/* ===== FORM SETUP =====
-   Paste a form endpoint below to receive submissions directly
-   (a GoHighLevel inbound webhook URL from Automations, or a Formspree URL).
-   If left empty, the form opens a pre-filled email to rodney@nevercable.com instead. */
-var FORM_ENDPOINT = "";
-var FORM_EMAIL = "rodney@nevercable.com";
-
-document.querySelectorAll('a[data-type]').forEach(function(a){
-  a.addEventListener('click',function(){ var s=document.getElementById('f-type'); if(s){ for(var i=0;i<s.options.length;i++){ if(s.options[i].text===a.dataset.type){ s.selectedIndex=i; } } } });
-});
-
-document.getElementById('partnerForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target, ok=true;
-  f.querySelectorAll('[required]').forEach(function(el){ var bad=!el.value.trim()||(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value)); el.style.borderColor=bad?'#d92d20':''; if(bad&&ok){ok=false;el.focus();} });
-  if(!ok) return;
-  var data={}; new FormData(f).forEach(function(v,k){data[k]=v;});
-  data.source='AccuView partner page';
-  function done(){ f.querySelector('.form-body').style.display='none'; document.getElementById('formOk').style.display='block'; }
-  if(FORM_ENDPOINT){
-    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .then(function(r){ if(!r.ok) throw 0; done(); })
-      .catch(function(){ document.getElementById('formErr').style.display='block'; });
-  } else {
-    var body='Name: '+data.name+'\nCompany/Property: '+data.company+'\nType: '+data.audience+'\nCity/State: '+data.city_state+'\nEmail: '+data.email+'\nPhone: '+(data.phone||'')+'\n\n'+(data.message||'');
-    window.location.href='mailto:'+FORM_EMAIL+'?subject='+encodeURIComponent('AccuView partner inquiry — '+data.company)+'&body='+encodeURIComponent(body);
-    done();
-  }
-});
+(function(){
+  var h=document.getElementById('top'),m=document.getElementById('mbar');
+  function onS(){var y=window.scrollY;h.classList.toggle('scrolled',y>20);m.classList.toggle('show',y>500);}
+  window.addEventListener('scroll',onS,{passive:true});onS();
+  document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+    document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on')});
+    t.classList.add('on');var p=document.getElementById(t.dataset.pane);p.classList.add('on');
+    p.querySelectorAll('.rv').forEach(function(r){r.classList.add('in')});
+  })});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  } else {document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});}
+})();
 </script>
 </body>
 </html>
